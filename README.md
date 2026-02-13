@@ -1,2 +1,2 @@
 # DemoRepo
-Its a demo purpose repository
+Its a practice  purpose repository
